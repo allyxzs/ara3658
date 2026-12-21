@@ -1,0 +1,33 @@
+{
+ "n": 3658,
+ "name": "Neighborhoods & Districts Elevation & Effort Estimator",
+ "function": "estimates effort for district walks with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#fb7185",
+ "layout": "split",
+ "port": 36580,
+ "defaults": [
+  6.0,
+  80.0,
+  64,
+  8.0
+ ],
+ "result": [
+  1.37,
+  13.33,
+  11.6,
+  492.8
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\"/><rect x=\"64\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".6\"/><rect x=\"16\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".45\"/><rect x=\"64\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".8\"/></svg>"
+}
